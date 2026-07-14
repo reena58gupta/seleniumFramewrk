@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite verbose="0" name="Failed suite [Selenium.SeleniumFramework.EndtoendshoppingTest]">
+  <test thread-count="5" verbose="0" name="Command line test(failed)">
+    <classes>
+      <class name="Selenium.SeleniumFramework.EndtoendshoppingTest">
+        <methods>
+          <include name="getLoadingPage"/>
+          <include name="tearDown"/>
+          <include name="login" invocation-numbers="1 0"/>
+        </methods>
+      </class> <!-- Selenium.SeleniumFramework.EndtoendshoppingTest -->
+    </classes>
+  </test> <!-- Command line test(failed) -->
+</suite> <!-- Failed suite [Selenium.SeleniumFramework.EndtoendshoppingTest] -->

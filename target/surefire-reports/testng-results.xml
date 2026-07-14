@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results skipped="0" failed="0" ignored="0" total="2" passed="2">
+  <reporter-output>
+  </reporter-output>
+  <suite name="Suite" duration-ms="37519" started-at="2026-07-10T20:15:26 IST" finished-at="2026-07-10T20:16:03 IST">
+    <groups>
+    </groups>
+    <test name="Test" duration-ms="37519" started-at="2026-07-10T20:15:26 IST" finished-at="2026-07-10T20:16:03 IST">
+      <class name="Selenium.SeleniumFramework.EndtoendshoppingTest">
+        <test-method status="PASS" signature="getLoadingPage()[pri:0, instance:Selenium.SeleniumFramework.EndtoendshoppingTest@1dc3715]" name="getLoadingPage" is-config="true" duration-ms="21283" started-at="2026-07-10T20:15:27 IST" finished-at="2026-07-10T20:15:48 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getLoadingPage -->
+        <test-method status="PASS" signature="getLoadingPage()[pri:0, instance:Selenium.SeleniumFramework.EndtoendshoppingTest@1dc3715]" name="getLoadingPage" is-config="true" duration-ms="20557" started-at="2026-07-10T20:15:27 IST" finished-at="2026-07-10T20:15:47 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getLoadingPage -->
+        <test-method status="PASS" signature="login(java.util.HashMap)[pri:0, instance:Selenium.SeleniumFramework.EndtoendshoppingTest@1dc3715]" name="login" duration-ms="9447" started-at="2026-07-10T20:15:47 IST" data-provider="DP1" finished-at="2026-07-10T20:15:57 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=ResAdmin1$, email=reenagupta@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method status="PASS" signature="login(java.util.HashMap)[pri:0, instance:Selenium.SeleniumFramework.EndtoendshoppingTest@1dc3715]" name="login" duration-ms="8723" started-at="2026-07-10T20:15:48 IST" data-provider="DP1" finished-at="2026-07-10T20:15:57 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=ResAdmin1$, email=reena11gupta@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method status="PASS" signature="tearDown()[pri:0, instance:Selenium.SeleniumFramework.EndtoendshoppingTest@1dc3715]" name="tearDown" is-config="true" duration-ms="6266" started-at="2026-07-10T20:15:57 IST" finished-at="2026-07-10T20:16:03 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method status="PASS" signature="tearDown()[pri:0, instance:Selenium.SeleniumFramework.EndtoendshoppingTest@1dc3715]" name="tearDown" is-config="true" duration-ms="4432" started-at="2026-07-10T20:15:57 IST" finished-at="2026-07-10T20:16:01 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Selenium.SeleniumFramework.EndtoendshoppingTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
