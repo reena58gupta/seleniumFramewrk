@@ -44,7 +44,7 @@ public class EndtoendshoppingTest extends Baseclass
 	
 	{		
 		String[] productName = { "ZARA COAT 3", "ADIDAS ORIGINAL" };
-		System.out.println("This is test class");
+		System.out.println("This is test class"); 
 		//getLoadingPage();
 		driver= super.driver.get();
 		comShopFunc= new Commonshoppingfunctions(driver);
